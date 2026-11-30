@@ -58,13 +58,13 @@ abline(model)
 
 
 
-(5) Go to <https://forms.cloud.microsoft/r/b6cb3DxBbD> to fill out your result!
+(5) Go to <https://forms.cloud.microsoft/r/iY9BqaWJab> to fill out your result!
 
 ```{r}
 #| echo: false
 #| column: body
 #| out-width: 30%
-knitr::include_graphics("../images/QRCode_reg.png")
+knitr::include_graphics("../images/QRCode_reg_f26.png")
 ```
 
 ## Discussion
