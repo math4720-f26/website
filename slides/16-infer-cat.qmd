@@ -1033,33 +1033,33 @@ qchisq(0.05, df = (2 - 1) * (3 - 1), lower.tail = FALSE)  ## critical value
 
 
 
-## AI Education Research
+<!-- ## AI Education Research -->
 
-- Help Marquette to offer AI-related courses, and better teaching using AI!
+<!-- - Help Marquette to offer AI-related courses, and better teaching using AI! -->
 
-- <https://carrollu.qualtrics.com/jfe/form/SV_07bFl5NeSI8tIWO>
-
-
-:::: columns
-
-::: {.column width="50%"}
-
-```{r}
-#| out-width: 70%
-knitr::include_graphics("./images/16-infer-cat/survey.png")
-```
-
-:::
+<!-- - <https://carrollu.qualtrics.com/jfe/form/SV_07bFl5NeSI8tIWO> -->
 
 
-::: {.column width="50%"}
+<!-- :::: columns -->
 
-```{r}
-#| out-width: 70%
-knitr::include_graphics("./images/16-infer-cat/qrcode_survey.png")
-```
+<!-- ::: {.column width="50%"} -->
 
-:::
+<!-- ```{r} -->
+<!-- #| out-width: 70% -->
+<!-- knitr::include_graphics("./images/16-infer-cat/survey.png") -->
+<!-- ``` -->
+
+<!-- ::: -->
 
 
-::::
+<!-- ::: {.column width="50%"} -->
+
+<!-- ```{r} -->
+<!-- #| out-width: 70% -->
+<!-- knitr::include_graphics("./images/16-infer-cat/qrcode_survey.png") -->
+<!-- ``` -->
+
+<!-- ::: -->
+
+
+<!-- :::: -->

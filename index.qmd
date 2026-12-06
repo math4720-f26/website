@@ -56,9 +56,9 @@ format:
 | 13 | Tue, Nov 24 | Correlation; Overview of Regression | [🖥️ correlation](slides/14-correlation-slides.html) <br> [🖥️ regression](slides/15-regression-slides.html) <br> 👉 [regression fitting](ojs/model-reg-ojs.html) | [IS Ch 27.1; IS Ch 27.2](https://chenghanyu-introstatsbook.netlify.app/model-reg) | [`r fontawesome::fa("file-code")`](/code/26-model-reg.R) (correlation and regression) |  |  |  |  |
 |  | Thu, Nov 26 | ***NO CLASS: Thanksgiving*** |  |  |  |  |  |  |  |
 | 14 | Tue, Dec 1 | Simple Linear Regression: Model and Fitting [**Activity: Height vs. Shoe Size**](/activity/act_reg.html) |  |  |  |  |  |  |  |
-|  | Thu, Dec 3 | Simple Linear Regression: Inference | 👉 sampling distribution of coefficients | IS Ch 27.3 - 27.5 |  | ✍️ HW 8 (due 12/11) | Worksheet 10 |  |  |
+|  | Thu, Dec 3 | Simple Linear Regression: Inference | 👉 [sampling distribution of coefficients](ojs/model-reg-beta-ojs.html) | IS Ch 27.3 - 27.5 |  | ✍️ [HW 8 (due 12/11)](hw/hw08.html) | Worksheet 10 |  |  |
 | 15 | Tue, Dec 8 | Simple Linear Regression: Prediction |  |  |  |  |  |  |  |
-|  | Thu, Dec 10 | Categorical Data Analysis |  | IS Ch 27.6 |  |  |  | ✅ Quiz 4 | ✅ Take-home Final Exam |
+|  | Thu, Dec 10 | Categorical Data Analysis | [🖥️ infer-cat](slides/16-infer-cat-slides.html) | [IS Ch 27.6](https://chenghanyu-introstatsbook.netlify.app/infer-cat) |  |  |  | ✅ Quiz 4 | ✅ Take-home Final Exam |
 | 16 | Thu, Dec 17 | **In-class Final Exam** **(8 - 10 AM)** |  |  |  |  |  |  |  |
 :::
 
