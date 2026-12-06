@@ -1650,32 +1650,23 @@ X-squared = 0.7, df = 2, p-value = 0.7</code></pre>
 <pre><code>[1] 5.99</code></pre>
 </div>
 </div>
-</section><section id="ai-education-research" class="level2"><h2 class="anchored" data-anchor-id="ai-education-research">AI Education Research</h2>
-<ul>
-<li><p>Help Marquette to offer AI-related courses, and better teaching using AI!</p></li>
-<li><p><a href="https://carrollu.qualtrics.com/jfe/form/SV_07bFl5NeSI8tIWO" class="uri">https://carrollu.qualtrics.com/jfe/form/SV_07bFl5NeSI8tIWO</a></p></li>
-</ul>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure"><p><img src="./images/16-infer-cat/survey.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
-</figure>
-</div>
-</div>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure"><p><img src="./images/16-infer-cat/qrcode_survey.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
-</figure>
-</div>
-</div>
-</div>
-</div>
-</div>
+<!-- ## AI Education Research -->
+<!-- - Help Marquette to offer AI-related courses, and better teaching using AI! -->
+<!-- - <https://carrollu.qualtrics.com/jfe/form/SV_07bFl5NeSI8tIWO> -->
+<!-- :::: columns -->
+<!-- ::: {.column width="50%"} -->
+<!-- ```{r} -->
+<!-- #| out-width: 70% -->
+<!-- knitr::include_graphics("./images/16-infer-cat/survey.png") -->
+<!-- ``` -->
+<!-- ::: -->
+<!-- ::: {.column width="50%"} -->
+<!-- ```{r} -->
+<!-- #| out-width: 70% -->
+<!-- knitr::include_graphics("./images/16-infer-cat/qrcode_survey.png") -->
+<!-- ``` -->
+<!-- ::: -->
+<!-- :::: -->
 
 
 <script type="ojs-module-contents">
@@ -1699,6 +1690,41 @@ window._ojs.paths.runtimeToRoot = "../..";
 window._ojs.paths.docToRoot = "..";
 window._ojs.selfContained = false;
 window._ojs.runtime.interpretFromScriptTags();
+</script><script>
+  // htmlwidgets need to know to resize themselves when slides are shown/hidden.
+  // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
+  // slide changes (different for each slide format).
+  (function () {
+    // dispatch for htmlwidgets
+    function fireSlideEnter() {
+      const event = window.document.createEvent("Event");
+      event.initEvent("slideenter", true, true);
+      window.document.dispatchEvent(event);
+    }
+
+    function fireSlideChanged(previousSlide, currentSlide) {
+      fireSlideEnter();
+
+      // dispatch for shiny
+      if (window.jQuery) {
+        if (previousSlide) {
+          window.jQuery(previousSlide).trigger("hidden");
+        }
+        if (currentSlide) {
+          window.jQuery(currentSlide).trigger("shown");
+        }
+      }
+    }
+
+    // hookup for slidy
+    if (window.w3c_slidy) {
+      window.w3c_slidy.add_observer(function (slide_num) {
+        // slide_num starts at position 1
+        fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
+      });
+    }
+
+  })();
 </script><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
